@@ -109,8 +109,8 @@ fullwidth: true
     <div class="cards">
       <div class="card boxed">
         <img class="seal" src="/images/8c09e9caf7-4d51d9_7ad9a6a0e2de43488da302eacf3b2f68_mv2.png" alt="Lexus">
-        <p>Lexus &amp; Beautify Earth: Ornamental Crosswalk with Ruben Rojas</p>
-        <iframe class="video" src="https://www.youtube-nocookie.com/embed/ahdQge78u4U" title="Lexus and Beautify Earth: ornamental crosswalk with Ruben Rojas" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        <p>Lexus &amp; Beautify Earth: Ornamental Conifer</p>
+        <iframe class="video" src="https://www.youtube-nocookie.com/embed/ahdQge78u4U" title="Lexus and Beautify Earth: Ornamental Conifer" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
       </div>
       <div class="card boxed">
         <img class="seal" src="/images/33ee44513a-4d51d9_26dce8bcd50344c1bcbbd04320786feb_mv2.png" alt="Sheraton">
