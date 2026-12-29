@@ -21,7 +21,7 @@ permalink: "/post/beautify-partners-with-estrella-jalisco-brighten-100-communiti
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 *Portrait of Starr Greenfield, who helps L.A.'s homeless, painted by* [*Cecilia Romero*](https://marketplace.beautifyearth.com/artists/ceciliapaints) *on a wall in South Los Angeles*
 

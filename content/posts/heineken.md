@@ -18,7 +18,7 @@ permalink: "/post/heineken/"
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 ![Murals by Cloe Hakakian and Davia King in Hollywood for Heineken](/images/086ab8d30c-e1ec93_256748e6e6ba42fe84eac6d5714b8866_mv2.png)
 

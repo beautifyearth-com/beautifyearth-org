@@ -23,6 +23,7 @@
     { "source": "/blue-earth/", "destination": "/", "permanent": false },
     { "source": "/learn/", "destination": "/blog/", "permanent": true },
     { "source": "/learn-reading/", "destination": "/blog/", "permanent": true },
-    { "source": "/brand-showcase/", "destination": "/brands-agencies/", "permanent": true }
+    { "source": "/brands-agencies/", "destination": "https://art.beautifyearth.com/mural-advertising", "permanent": true },
+    { "source": "/brand-showcase/", "destination": "https://art.beautifyearth.com/mural-advertising", "permanent": true }
   ]
 }

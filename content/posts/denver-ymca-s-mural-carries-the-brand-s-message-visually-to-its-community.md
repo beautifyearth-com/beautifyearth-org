@@ -18,7 +18,7 @@ permalink: "/post/denver-ymca-s-mural-carries-the-brand-s-message-visually-to-it
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 ![Mural at YMCA in Denver by Michael Ortiz, sponsored by EcoMedia](/images/5d12b47ee5-e1ec93_a738d1b8a89f4b2f808d7649ee47982e_mv2.jpg)
 

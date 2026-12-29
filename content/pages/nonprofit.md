@@ -47,7 +47,7 @@ fullwidth: true
       <div class="card">
         <h3>Sponsors</h3>
         <p>Supercharge your brand with Art</p>
-        <p><a class="btn" href="/brands-agencies/">Get Started</a></p>
+        <p><a class="btn" href="https://art.beautifyearth.com/mural-advertising">Get Started</a></p>
       </div>
     </div>
   </div>

@@ -36,7 +36,7 @@ fullwidth: true
         <img src="/images/0a307cac52-4f296c_503f3a47c60045fa841a161b5a423b34_mv2.jpg" alt="Start a mural project">
         <h3>Start a Project</h3>
         <p>Start a mural campaign or create a mural for your local business. Hire an artist, find a wall, and manage a project of any size.</p>
-        <p><a class="btn" href="/brands-agencies/">Be the Producer</a></p>
+        <p><a class="btn" href="https://art.beautifyearth.com/mural-advertising">Be the Producer</a></p>
       </div>
       <div class="card">
         <img src="/images/2a59619600-4f296c_6f49593ea84f44cda2443df61ef9516a_mv2.jpg" alt="Artist painting a mural">

@@ -90,7 +90,7 @@ fullwidth: true
       <img src="/images/display/43933e1010-66e437_33d99be638394c9baeacc16d8be37722_mv2.jpg" alt="FOCUS mural behind a sponsored Lexus campaign">
       <h3>Sponsors</h3>
       <p>Sponsor murals in the locations or communities of your choice.</p>
-      <p><a class="btn" href="/brands-agencies/">Sign Up</a></p>
+      <p><a class="btn" href="https://art.beautifyearth.com/mural-advertising">Sign Up</a></p>
     </div>
     <div class="card boxed part">
       <img src="/images/display/6ec745bf96-a319bc_34ffbda266de4d90a0e025afc66a3bf7_mv2.jpg" alt="Blue mural wall with a row of dogs in front">

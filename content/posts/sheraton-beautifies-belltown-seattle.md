@@ -21,7 +21,7 @@ permalink: "/post/sheraton-beautifies-belltown-seattle/"
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 *Mural by Cody Bogart in Belltown area of Seattle for Sheraton*
 
@@ -33,7 +33,7 @@ Our online platform removes the friction from the process, making it easy for br
 
 The project turned a success by bringing together various local groups and bringing beauty to this bland, but highly trafficked wall. The focus of the gathering became the Art and together the community left its footprint for all to see. A great example of how brand and community can stand together to bring about positive influence to local communities.
 
-[Learn more](/brands-agencies/) about how Beautify can help create campaigns like this for your brand or agency
+[Learn more](https://art.beautifyearth.com/mural-advertising) about how Beautify can help create campaigns like this for your brand or agency
 
 [*Evan Meyer*](https://www.linkedin.com/in/evan-meyer/) *is a co-founder and the CEO of Beautify.*
 

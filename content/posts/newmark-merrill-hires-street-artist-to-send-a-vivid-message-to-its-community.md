@@ -21,7 +21,7 @@ permalink: "/post/newmark-merrill-hires-street-artist-to-send-a-vivid-message-to
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 ---
 
