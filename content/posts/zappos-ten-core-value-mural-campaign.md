@@ -19,7 +19,7 @@ Dec 10, 2020 | 2 min read
 
 ## Ten walls in ten cities bring the company's core values to vivid life.
 
-Our online platform has delivered results for more than 50 brands from local to global. [Contact us](/brands-agencies/) to discuss what we can do for you.
+Our online platform has delivered results for more than 50 brands from local to global. [Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 *Mural in Los Angeles by* [*Ruben Rojas*](https://marketplace.beautifyearth.com/artists/rubenrojas) *and* [*SEL*](https://marketplace.beautifyearth.com/artists/sel) *for Zappos*
 

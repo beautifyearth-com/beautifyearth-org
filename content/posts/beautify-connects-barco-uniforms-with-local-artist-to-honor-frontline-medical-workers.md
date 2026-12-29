@@ -22,7 +22,7 @@ permalink: "/post/beautify-connects-barco-uniforms-with-local-artist-to-honor-fr
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 *Mural in Los Angeles for Barco Uniforms by* [*Samir Evol*](https://marketplace.beautifyearth.com/artists/samirevol)
 

@@ -44,7 +44,7 @@ The platform streamlines connections between brands and professional street arti
 ### Quote from Givewith
 "Givewith created a digital advertising campaign that raised awareness around Lexus' and Beautify Earth's dedication to creating a world worth exploring, while increasing sentiment and favorability for the Lexus brand and the first-ever UX."
 
-[Learn more](/brands-agencies/) about how Beautify can help create campaigns like this for your brand or agency, or check out some [local artists](https://marketplace.beautifyearth.com/#/artists) here.
+[Learn more](https://art.beautifyearth.com/mural-advertising) about how Beautify can help create campaigns like this for your brand or agency, or check out some [local artists](https://marketplace.beautifyearth.com/#/artists) here.
 
 **About the Author:** [Evan Meyer](https://www.linkedin.com/in/evan-meyer/) is a co-founder and the CEO of Beautify.
 

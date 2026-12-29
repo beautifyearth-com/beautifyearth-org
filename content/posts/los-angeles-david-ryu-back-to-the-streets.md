@@ -31,7 +31,7 @@ Beautify and CD4 have a [history](/post/great-street-initiatives/) of creating e
 
 ## [ADD YOUR WALL](/local-business/)
 
-> "This spark in Council District 4 will lead to many more beautified walls. We encourage everyone to [look here](/brands-agencies/) for walls they can help beautify. When we brighten blighted walls, we improve neighborhoods. It's critical to have more [business owners enlist their walls here](/local-business/) to bring some much needed love and recognition to their establishment and their neighborhood."
+> "This spark in Council District 4 will lead to many more beautified walls. We encourage everyone to [look here](https://art.beautifyearth.com/mural-advertising) for walls they can help beautify. When we brighten blighted walls, we improve neighborhoods. It's critical to have more [business owners enlist their walls here](/local-business/) to bring some much needed love and recognition to their establishment and their neighborhood."
 
 **Fourth District Councilmember David Ryu**
 

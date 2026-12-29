@@ -21,7 +21,7 @@ Updated: Jan 31, 2021
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 *Mural by* [*Ruben Rojas*](https://marketplace.beautifyearth.com/artists/rubenrojas) *in Clarksdale, Mississippi for American Express*
 
@@ -37,7 +37,7 @@ CRI coordinator Katrina Zavalney explained the mural's value: "It's more than ju
 
 There are millions of communities that need some love and inspiration and a little bit of paint can go a long way. Help create another success story like this in a community near...or not near you.
 
-Sponsor a mural [here](/brands-agencies/)!
+Sponsor a mural [here](https://art.beautifyearth.com/mural-advertising)!
 
 - Community
 - Education

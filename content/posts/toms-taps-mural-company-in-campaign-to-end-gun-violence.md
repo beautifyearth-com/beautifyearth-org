@@ -19,7 +19,7 @@ permalink: "/post/toms-taps-mural-company-in-campaign-to-end-gun-violence/"
 
 ## The shoe brand hired street artists skilled in experiential marketing to deliver its message.
 
-Our online platform has delivered results for more than 50 brands from local to global. [Contact us](/brands-agencies/) to discuss what we can do for you.
+Our online platform has delivered results for more than 50 brands from local to global. [Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 ---
 

@@ -23,7 +23,7 @@ permalink: "/post/target-brings-murals-to-their-employees-as-well-as-customers/"
 
 Our online platform has delivered results for more than 50 brands from local to global.
 
-[Contact us](/brands-agencies/) to discuss what we can do for you.
+[Contact us](https://art.beautifyearth.com/mural-advertising) to discuss what we can do for you.
 
 Target understands the value of beauty, even at low prices, from the top of the company down. Beautify's partnership with Target, which began in 2020, will bring beauty *inside* the company, to workers in 10 to 12 of the company's giant distribution centers nationwide. The murals brighten up what's typically a grey and drab area, turn a bare wall into a bright spot of inspiration.
 
